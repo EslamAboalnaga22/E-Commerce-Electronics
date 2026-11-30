@@ -6,6 +6,14 @@ The project provides a complete backend solution including authentication, produ
 
 ---
 
+## 🎥 Project Showcase
+
+Check out my LinkedIn post to see the project in action:
+
+🔗 [View Project on LinkedIn](https://lnkd.in/p/etePk3jh)
+
+---
+
 # 🚀 Overview
 
 This project is a complete RESTful API for an electronics store.
