@@ -10,7 +10,7 @@ The project provides a complete backend solution including authentication, produ
 
 Check out my LinkedIn post to see the project in action:
 
-🔗 [View Project on LinkedIn](https://lnkd.in/p/etePk3jh)
+🔗 [View Project on LinkedIn](https://lnkd.in/p/ew__8Ypt)
 
 ---
 
